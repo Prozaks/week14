@@ -1,0 +1,20 @@
+class Array:
+    def __init__(self):
+        self.array = []
+
+    def append(self, item):
+        self.array.append(item)
+        
+    def remove(self, item):
+        if item not in self.array:
+            raise ValueError (f"{item} not found")
+        self.array.remove(item)
+            
+    def insert(self, index, item):
+        self.array.insert(index, item)
+
+    def pop(self, index):
+        self.array.pop(index)
+
+    def __str__(self):
+        return str(self.array)
